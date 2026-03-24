@@ -1,0 +1,11 @@
+.scoreSection{
+    display: flex;
+    justify-content: center;
+    margin: 30px 100px;
+    gap: 60px;
+}
+
+.Score{
+    font-size: 18px;
+    font-weight: bold;
+}
